@@ -290,6 +290,20 @@ a,button,summary,label{touch-action:manipulation}
 }
 
 /* ==========================================================================
+   7a. RESULTS (numbers from recent client work)
+   ========================================================================== */
+.res-head{display:grid;gap:var(--s4);margin-bottom:var(--s7)}
+.res-grid{display:grid;gap:var(--s4)}
+.res{display:grid;gap:var(--s3);align-content:start;padding:var(--s6);border-radius:var(--r3);background:var(--surface);border:1px solid var(--line)}
+.res .num{font-family:var(--font-display);font-weight:600;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-0.035em;color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
+.res h3{font-size:20px;line-height:1.2;letter-spacing:-0.01em}
+.res p{font-size:15px;color:var(--muted)}
+.res-src{margin-top:var(--s5);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2) var(--s3);font-size:14px;color:var(--muted)}
+.res-src b{color:var(--text);font-weight:600}
+@media (min-width:640px){.res-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){.res-grid{grid-template-columns:repeat(3,1fr);gap:var(--s5)}}
+
+/* ==========================================================================
    7b. TESTIMONIALS CAROUSEL (dashed slides are placeholders until a real quote is in)
    Native scroll snapping, so it swipes on phones; buttons, dots and arrow
    keys move one slide at a time.
@@ -385,8 +399,8 @@ a,button,summary,label{touch-action:manipulation}
 .sign span{color:var(--muted)}
 @media (min-width:640px){.founder-media{aspect-ratio:16/10}}
 @media (min-width:1024px){
-  .founder-media{aspect-ratio:1672/941;max-height:100svh;min-height:600px}
-  .founder-media img{object-position:70% 35%}
+  .founder-media{aspect-ratio:auto;width:100%;height:min(56.28vw,100vh);height:min(56.28vw,100svh);min-height:600px}
+  .founder-media img{object-position:70% 0%}
   .founder-copy{position:absolute;inset:0;display:flex;align-items:center;padding:0}
   .founder-copy .wrap{width:100%}
   .founder-copy .inner{max-width:min(500px,calc(50vw - var(--s9)))}
